@@ -5,9 +5,9 @@ interface:
 dependencies:
   tools:
     - type: "mcp"
-      value: "campaigns"
-      description: "Campaign account and post analytics"
+      value: "dfl"
+      description: "DFL MCP: Campaign account and post analytics"
       transport: "streamable_http"
-      url: "https://campaigns.mcp.devfellowship.com/mcp"
+      url: "https://mcp.devfellowship.com/mcp"
 policy:
   allow_implicit_invocation: true

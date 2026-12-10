@@ -8,7 +8,7 @@ metadata:
 
 # Campaign content performance
 
-Use the Campaigns MCP at `https://campaigns.mcp.devfellowship.com/mcp`.
+Use the DFL MCP at `https://mcp.devfellowship.com/mcp` (the Campaigns tools).
 Do not replace it with direct database or Zernio access.
 
 ## Select the analysis basis

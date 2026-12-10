@@ -16,7 +16,7 @@ test("publishes the skill with the campaigns MCP dependency", () => {
 
 	const openai = readFileSync(new URL("agents/openai.yaml", skillPath), "utf8");
 	assert.match(openai, /allow_implicit_invocation:\s*true/);
-	assert.match(openai, /https:\/\/campaigns\.mcp\.devfellowship\.com\/mcp/);
+	assert.match(openai, /https:\/\/mcp\.devfellowship\.com\/mcp/);
 	assert.match(openai, /\$campaigns-content-performance/);
 });
 
